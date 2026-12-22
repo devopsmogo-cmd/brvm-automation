@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-21",
-  "heure": "21:52:11",
+  "date": "2026-12-22",
+  "heure": "20:02:55",
   "source": "Richbourse",
   "richbourse": [
     {
@@ -54,7 +54,7 @@
   ],
   "synthese": {
     "total_analyses": 8,
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "source": "Richbourse"
   }
 }
