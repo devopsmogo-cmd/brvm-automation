@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-22",
-  "heure": "20:01:42",
+  "date": "2026-12-23",
+  "heure": "19:42:37",
   "notes": [
     {
       "titre": "Secteur bancaire en croissance forte",
@@ -13,14 +13,14 @@
       ],
       "secteurs_affectes_negativement": [],
       "actions_impactees": [
-        "SMBC",
-        "BICB",
-        "BICC",
         "NSBC",
-        "ECOC",
+        "SMBC",
         "SEMC",
+        "ECOC",
         "BOAB",
-        "ORAC"
+        "ORAC",
+        "BICB",
+        "BICC"
       ],
       "probabilite": 0.72,
       "horizon": "court_terme",
@@ -39,14 +39,14 @@
       ],
       "secteurs_affectes_negativement": [],
       "actions_impactees": [
-        "SMBC",
-        "BICB",
-        "BICC",
         "NSBC",
-        "ECOC",
+        "SMBC",
         "SEMC",
+        "ECOC",
         "BOAB",
-        "ORAC"
+        "ORAC",
+        "BICB",
+        "BICC"
       ],
       "probabilite": 0.64,
       "horizon": "court_terme",
@@ -102,9 +102,9 @@
       ],
       "secteurs_affectes_negativement": [],
       "actions_impactees": [
+        "ORGT",
         "CIEC",
-        "SNTS",
-        "ORGT"
+        "SNTS"
       ],
       "probabilite": 0.72,
       "horizon": "moyen_terme",
