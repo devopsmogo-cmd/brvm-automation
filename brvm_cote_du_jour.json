@@ -1,7 +1,7 @@
 {
   "cote_data": {
-    "date": "2026-12-24",
-    "heure": "19:38:29",
+    "date": "2026-12-25",
+    "heure": "19:26:08",
     "source": "https://www.brvm.org/fr/bulletins-officiels-de-la-cote",
     "actions": {
       "BRVM-C": {
@@ -27,6 +27,6 @@
       "actions_baisse": 3,
       "nb_actions": 3
     },
-    "timestamp": "2026-12-24T19:38:29.777149"
+    "timestamp": "2026-12-25T19:26:08.354345"
   }
 }
