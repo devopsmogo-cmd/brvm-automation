@@ -1,22 +1,22 @@
 {
   "cote_data": {
-    "date": "2026-12-29",
-    "heure": "20:56:09",
+    "date": "2026-12-31",
+    "heure": "20:40:16",
     "source": "https://www.brvm.org/fr/bulletins-officiels-de-la-cote",
     "actions": {
       "BRVM-C": {
-        "cours": 485.99,
-        "variation": 1.08,
+        "cours": 501.11,
+        "variation": 1.9,
         "volume": ""
       },
       "BRVM-30": {
-        "cours": 236.65,
-        "variation": 1.22,
+        "cours": 244.68,
+        "variation": 1.99,
         "volume": ""
       },
       "BRVM-PRES": {
-        "cours": 184.91,
-        "variation": 1.12,
+        "cours": 190.59,
+        "variation": 1.73,
         "volume": ""
       }
     },
@@ -27,6 +27,6 @@
       "actions_baisse": 0,
       "nb_actions": 3
     },
-    "timestamp": "2026-12-29T20:56:09.297189"
+    "timestamp": "2026-12-31T20:40:16.119954"
   }
 }
